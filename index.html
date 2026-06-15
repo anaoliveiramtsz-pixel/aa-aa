@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Player de Música</title>
+
+   <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>FELIZ DIA DOS NAMORADOS</h2>
+
+        <button onclick="tocarMusica()">CLIQUE AQUI</button>
+
+        <br>
+
+        <audio id="musica" controls>
+            <source src="musica.mp3.mpeg" type="audio/mpeg">
+            Seu navegador não suporta áudio.
+        </audio>
+    </div>
+
+    <script>
+        function tocarMusica() {
+            document.getElementById("musica").play();
+        }
+    </script>
+
+</body>
+</html>
